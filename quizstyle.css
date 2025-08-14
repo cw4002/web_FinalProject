@@ -1,0 +1,172 @@
+body {
+    background-image: url("img/quiz.JPEG");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh; 
+    margin: 3%;
+    padding: 0;
+}
+
+header {
+    background-color: #ffebf0;
+    padding: 10px 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+header nav a img.shopping-icon {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+.book-card {
+    height: 100%; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
+
+.book-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.book-card img {
+    width: 100%; 
+    height: 250px; 
+    object-fit: cover; 
+    border-radius: 5px;
+}
+
+.book-card .btn {
+    text-align: center;
+}
+
+form {
+    background-color: #f4dfeb;
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #66646158;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 60px;
+    text-align: center;
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #3a3737be;
+    font-size: 20px;
+}
+
+form h2{
+    color: #312e2ed7;
+    margin-top: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+form input[type="submit"],
+form input[type="reset"] {
+    width: 150px;
+    padding: 8px 15px; 
+    font-size: 16px;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px auto;
+    display: inline-block; 
+}
+
+form input[type="submit"] {
+    background-color: #f293bf;
+}
+
+form input[type="reset"] {
+    background-color: #7ccbd9;
+}
+
+form input[type="submit"]:hover {
+    background-color: #d17da4;
+}
+
+form input[type="reset"]:hover {
+    background-color: #68acb8;
+}
+
+.warning {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 10px;
+    border: 1px solid #ffeeba;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button {
+    padding: 8px 15px; 
+    margin: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #6c63ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: inline-block; 
+}
+
+button:hover {
+    background-color: #5547c6;
+}
+
+#quiz-result {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #3a3737;
+}
+
+footer {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+footer a {
+    text-decoration: none;
+    color: #6c63ff;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .quiz-container {
+        padding: 20px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .question {
+        font-size: 20px; 
+    }
+
+    .answer-options label {
+        font-size: 16px;
+    }
+}

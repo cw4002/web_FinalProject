@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Book Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&family=Lavishly+Yours&family=Yuji+Mai&display=swap" rel="stylesheet">    
+    <style>
+        .fredericka-the-great-regular {
+        font-family: "Fredericka the Great", serif;
+        font-weight: 400;
+        font-style: normal;
+        }
+
+        body {
+            background-image: url("img/homebg.gif");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed; 
+            font-family: 'Quicksand', sans-serif;
+            line-height: 1.6;
+        }
+        h1 {
+            font-family: 'Merriweather', serif;
+            font-weight: 700;
+        }
+
+        /* @keyframes floatAndFade {
+            0% { transform: translateY(0); opacity: 1; }
+            50% { transform: translateY(-10px); opacity: 0.5; }
+            100% { transform: translateY(0); opacity: 1; }
+        } */
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+
+        h2 {
+            font-family: "Fredericka the Great", serif;
+            color: white;
+            text-shadow:2px 2px 5px rgba(0, 0, 0, 0.5);
+            font-size: 3em;
+            font-weight: 600;
+            animation: float 2s infinite ease-in-out;
+            margin-bottom: 3%;
+        }
+        .lead {
+            font-size: 1.2rem;
+            color: white;  
+            width: 70%;
+            text-indent: 2em;
+            margin: 0 auto;
+            text-align: justify; 
+            margin-bottom: 3%;
+            padding: 20px;
+            border-radius: 20px;
+            text-shadow:2px 2px 5px rgba(0, 0, 0, 0.5);
+            background-color: rgba(255, 189, 144, 0.7);
+            background-image: url("img/cartographer.png");
+            background-size: cover;
+        }
+
+        @keyframes glow {
+            0% { 
+                box-shadow: 0 0 5px #aa6e43, 0 0 15px #aa6e43, 0 0 20px #aa6e43;
+            }
+            50% { 
+                box-shadow: 0 0 10px blanchedalmond, 0 0 25px blanchedalmond, 0 0 30px blanchedalmond;
+            }
+            100% { 
+                box-shadow: 0 0 5px #aa6e43, 0 0 10px #aa6e43, 0 0 20px #aa6e43;
+            }
+        }
+
+        .explore-btn {
+            background-color: #c07e4f;
+            border: none;
+            border-radius: 20px;
+            padding: 12px 24px;
+            color: white;
+            font-family: "Fredericka the Great", serif;
+            font-size: 1.2rem;
+            font-weight: bold;
+            /* text-transform: uppercase; */
+            animation: glow 1.5s infinite;
+            transition: all 0.3s ease-in-out;
+        }
+
+        @keyframes fade {
+            0%, 100% { opacity: 0; }
+            50% { opacity: 1; }
+        }
+
+        .explore-btn:hover {
+            background-color: #9e6535;
+            animation:none;
+        }
+
+        .explore-btn span{
+            animation: fade 1.5s infinite;
+        }
+
+        .explore-btn:hover span {
+            animation: none; 
+            color:white;
+        }
+
+        .explore-btn:active{
+            color:white;
+        }
+
+
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 85vh;
+            text-align: center;
+        }
+
+        header {
+            background-color:blanchedalmond;
+            border-bottom: 2px solid rgb(229, 202, 163);
+        }
+        footer {
+            /* background-color: #343a40; */
+            color: #fff;
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        .shopping-icon {
+            width: 20px;
+        }
+
+        nav .btn {
+        background-color: #f8d7a1;
+        color: #5a3e2b;
+        border: none;
+        border-radius: 20px;
+        padding: 10px 15px;
+        font-family: 'Quicksand', sans-serif;
+        font-size: 1rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        transition: all 0.3s ease-in-out;
+        }
+
+        nav .btn:hover, .explore-btn:hover {
+            background-color: #dfb47d;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        nav .shopping-icon {
+            width: 24px;
+            height: 24px;
+            margin-right: 5px;
+        }
+
+        nav a:last-child .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header class="d-flex justify-content-between align-items-center px-4 py-3">
+        <h1 class="text-black">Your Virtual Bookstore</h1>
+        <nav class="d-flex align-items-center gap-3">
+            <a href="register.html" class="btn btn-sm btn-outline-primary">Register</a>
+            <a href="login.html" class="btn btn-sm btn-outline-primary">Login</a>
+            <a href="shopping.html" class="btn btn-sm btn-outline-primary">
+                <img src="img/shopping-cart.svg" alt="Shopping Cart" class="shopping-icon">
+            </a>
+        </nav>
+    </header>
+
+    <main class="container text-center">
+        <section class="intro my-5">
+            <h2>Discover the Joy of Reading !</h2>
+            <p class="lead">
+                Welcome to our online bookstore! Explore a curated collection of books and take fun quizzes to earn exclusive discounts. Let’s make reading even more rewarding!
+            </p>
+       
+            <a href="collection.html" class="btn btn-lg explore-btn mt-3">
+                <span>Explore Our Collection</span>
+            </a>
+        </section>
+    </main>
+
+    <footer class="text-center py-3 mt-5">
+        <p>&copy; 2024 Online Bookstore. All rights reserved.</p>
+    </footer>
+
+    <script src="store.js"></script>
+</body>
+</html>

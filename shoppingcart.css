@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    background-image: url("img/cartbg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh; 
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    background-color: rgba(255, 255, 255,0.1);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+#shopheader{
+    display: flex; 
+    align-items: baseline; 
+    width: 99%;
+    justify-content: space-between;
+}
+
+#homeicon:hover{
+    opacity: 0.7;
+}
+
+#homeicon:active{
+    opacity: 1;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #fff1bf;
+    vertical-align: middle;
+}
+
+.table th {
+    background-color:#ffe064dd;
+    font-weight: bold;
+}
+
+.table td {
+    background-color: #ffffffd3;
+}
+
+.table img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+#total {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    margin-top: 20px;
+    text-align: right;
+}
+
+#total::before {
+    content: "Total: $";
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #ffe68c;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover, #checkout:hover {
+    background-color: #ab6c38;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+#checkout{
+    font-weight: bold;
+    background-color: orange;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .table th, .table td {
+        padding: 10px;
+    }
+
+    #total {
+        font-size: 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+footer {
+    color: #fff;
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+}

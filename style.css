@@ -1,0 +1,113 @@
+body{
+    background-image: url("img/checkout.gif");
+    background-color: lightgoldenrodyellow;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.sign-login{
+    background-color: lightcyan;
+}
+#check-form{
+    background-color: lightgoldenrodyellow;
+}
+
+
+form{
+    background-color: #fff0f8f5;
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #66646158;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 150px;
+    text-align: center;
+}
+
+form label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #3a3737be;
+    font-size: 17px;
+}
+
+form input[type="text"]{
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #54525058;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+form h2{
+    color: #3a3737d7;
+    margin-top: 5px;
+}
+
+form input[type="submit"],
+form input[type="reset"] {
+    width: calc(40% - 40px);
+    padding: 10px;
+    font-size: 14px;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+form input[type="submit"] {
+    background-color: #f293bf;
+    margin-right: 20px;
+}
+
+form input[type="reset"] {
+    background-color: #7ccbd9;
+    margin-left: 20px;
+}
+
+form input[type="submit"]:hover {
+    background-color: #d17da4;
+}
+
+form input[type="reset"]:hover {
+    background-color: #68acb8;
+}
+
+footer {
+    position: relative;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 5%;
+}
+
+footer a{
+    font-family: 'Merriweather', serif;
+    font-weight: 700;
+    font-size: 1.2em;
+    color:rgb(98, 67, 26);
+    text-decoration: none;
+    margin: auto;
+    background-color: rgb(255, 252, 240);
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: 1.5px rgb(98, 67, 26) solid;
+    margin-top: 5%;
+}
+
+footer a:hover{
+    background-color:rgb(255, 241, 183);
+}
+
+footer a:active{
+    background-color: #fdc3d2f5;
+
+}
